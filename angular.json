@@ -66,7 +66,8 @@
                   "replace": "src/app/development/development.routes.ts",
                   "with": "src/app/development/development.routes.production.ts"
                 }
-              ]
+              ],
+              "serviceWorker": "ngsw-config.json"
             },
             "development": {
               "optimization": false,
